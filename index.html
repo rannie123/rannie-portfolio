@@ -864,7 +864,7 @@ Guidelines:
 
   async function callGeminiWithBackoff(userMessage, customApiKey, maxRetries = 2) {
     const apiKey = customApiKey || "";
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${encodeURIComponent(apiKey)}`;
+    const endpoint = "/api/chat";
 
     const contents = [
       ...conversationHistory,
