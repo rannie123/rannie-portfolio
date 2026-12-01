@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rannie-portfolio.netlify.app/sitemap.xml
