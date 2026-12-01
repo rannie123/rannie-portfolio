@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rannie Yusores — IT Technical Support, Help Desk Operations, Junior SOC/NOC Analyst, and Junior Cloud/Systems Support portfolio with an interactive AI Resume Assistant." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Rannie Yusores — IT Technical Support & Cybersecurity" />
+  <meta property="og:description" content="Computer Programming student and Cybersecurity Certificate holder in Cavite City, Philippines. Explore projects, experience, skills, and chat with Rannie's AI Resume Assistant." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Rannie Yusores",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cavite City",
+        "addressCountry": "PH"
+      },
+      "knowsAbout": [
+        "IT Technical Support",
+        "Help Desk Operations",
+        "Cybersecurity",
+        "Ubuntu Linux",
+        "TCP/IP Networking",
+        "Docker",
+        "Python",
+        "Java",
+        "TypeScript",
+        "React"
+      ]
+    }
+  </script>
+  <title>Rannie Yusores — IT Technical Support &amp; Cybersecurity</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            surface: {
+              light: '#ffffff',
+              dark: '#0a0a0a',
+            },
+            subtle: {
+              light: '#f4f4f5',
+              dark: '#141416',
+            },
+            border: {
+              light: '#e4e4e7',
+              dark: '#27272a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Custom scrollbar for clean minimalist look */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(161, 161, 170, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(161, 161, 170, 0.6);
+    }
+
+    /* Typing indicator dots */
+    @keyframes blink {
+      0%, 80%, 100% { opacity: 0.2; transform: scale(0.85); }
+      40% { opacity: 1; transform: scale(1); }
+    }
+    .dot-pulse span {
+      display: inline-block;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: currentColor;
+      animation: blink 1.4s infinite both;
+    }
+    .dot-pulse span:nth-child(2) { animation-delay: 0.2s; }
+    .dot-pulse span:nth-child(3) { animation-delay: 0.4s; }
+
+    /* Print / CV View Styling */
+    @media print {
+      header,
+      #floating-ai-btn,
+      #ai-drawer,
+      #ai-drawer-backdrop,
+      #toast-banner,
+      #copy-summary-btn,
+      button[onclick="window.print()"],
+      .quick-prompt-btn,
+      #inline-ai-strip {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+      }
+      main {
+        max-width: 100% !important;
+        padding-top: 0.5rem !important;
+        padding-bottom: 1rem !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface-light text-zinc-900 dark:bg-surface-dark dark:text-zinc-100 font-sans antialiased selection:bg-zinc-900 selection:text-white dark:selection:bg-zinc-100 dark:selection:text-zinc-900 transition-colors duration-200">
+
+<!-- Top Minimalist Navigation -->
+<header class="sticky top-0 z-30 backdrop-blur-md bg-white/80 dark:bg-neutral-950/80 border-b border-zinc-200/80 dark:border-zinc-800/80">
+  <div class="max-w-3xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between">
+    <a href="#top" class="font-mono text-xs sm:text-sm font-medium tracking-tight text-zinc-900 dark:text-zinc-100 hover:opacity-75 transition-opacity">
+      rannie.yusores<span class="text-zinc-400 dark:text-zinc-500">/cv</span>
+    </a>
+
+    <nav class="flex items-center gap-1 sm:gap-2">
+      <a href="#projects" class="hidden sm:inline-block px-2.5 py-1.5 text-xs font-medium text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 rounded-md transition-colors">
+        Projects
+      </a>
+      <a href="#experience" class="hidden sm:inline-block px-2.5 py-1.5 text-xs font-medium text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 rounded-md transition-colors">
+        Experience
+      </a>
+      <a href="#skills" class="hidden sm:inline-block px-2.5 py-1.5 text-xs font-medium text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 rounded-md transition-colors">
+        Skills
+      </a>
+
+      <!-- Open AI Assistant Header Trigger -->
+      <button id="header-ai-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 hover:opacity-90 transition-opacity shadow-sm">
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" />
+        </svg>
+        <span>Ask AI</span>
+      </button>
+
+      <!-- Theme Toggle Button -->
+      <button id="theme-toggle" type="button" aria-label="Toggle color theme" class="p-2 rounded-lg text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors">
+        <!-- Sun Icon (shown in dark mode) -->
+        <svg id="sun-icon" class="hidden dark:block w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+        </svg>
+        <!-- Moon Icon (shown in light mode) -->
+        <svg id="moon-icon" class="block dark:hidden w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- Main Single-Column Editorial Container -->
+<main id="top" class="max-w-3xl mx-auto px-5 sm:px-8 pt-12 sm:pt-16 pb-28 space-y-16">
+
+  <!-- Hero / Bio Section -->
+  <section class="space-y-6">
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div>
+        <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-zinc-950 dark:text-white">
+          Rannie Yusores
+        </h1>
+        <p class="mt-1.5 text-sm sm:text-base text-zinc-500 dark:text-zinc-400 flex items-center gap-2">
+          <span>Cavite City, Philippines</span>
+          <span class="text-zinc-300 dark:text-zinc-700">&bull;</span>
+          <span class="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-medium text-xs sm:text-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+              Open to Opportunities
+            </span>
+        </p>
+      </div>
+
+      <!-- Quick Copy / Contact Action -->
+      <div class="flex items-center gap-2">
+        <button id="copy-summary-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50/70 dark:bg-zinc-900/70 text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+          </svg>
+          <span id="copy-btn-label">Copy Profile</span>
+        </button>
+        <button onclick="window.print()" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50/70 dark:bg-zinc-900/70 text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z" />
+          </svg>
+          <span>Print CV</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Target Roles Badges -->
+    <div class="flex flex-wrap gap-1.5">
+        <span class="px-2.5 py-1 text-xs font-mono rounded-md bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-800">
+          IT Technical Support
+        </span>
+      <span class="px-2.5 py-1 text-xs font-mono rounded-md bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-800">
+          Help Desk Operations
+        </span>
+      <span class="px-2.5 py-1 text-xs font-mono rounded-md bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-800">
+          Junior SOC/NOC Analyst
+        </span>
+      <span class="px-2.5 py-1 text-xs font-mono rounded-md bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-800">
+          Junior Cloud/Systems Support
+        </span>
+    </div>
+
+    <!-- Summary Statement -->
+    <p class="text-base sm:text-[17px] leading-relaxed text-zinc-700 dark:text-zinc-300 font-normal">
+      Computer Programming student and Cybersecurity Certificate holder with hands-on Linux administration, wireless network auditing, AI data annotation, and full-stack web prototyping experience. Focused on building resilient systems, troubleshooting complex environments, and bridging operational reliability with practical security practices.
+    </p>
+
+    <!-- Inline Interactive AI Prompt Strip -->
+    <div id="inline-ai-strip" class="p-4 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50/80 dark:bg-zinc-900/50 space-y-3">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+          <span class="w-2 h-2 rounded-full bg-zinc-900 dark:bg-zinc-100"></span>
+          <span>Interactive Resume Assistant</span>
+        </div>
+        <span class="text-[11px] font-mono text-zinc-400 dark:text-zinc-500">Gemini Powered</span>
+      </div>
+      <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400">
+        Recruiting or evaluating fit? Ask my AI assistant directly about my troubleshooting background, Linux security labs, or project architecture:
+      </p>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" data-prompt="Why hire Rannie for IT Support?" class="quick-prompt-btn text-left px-3 py-2 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200 hover:border-zinc-900 dark:hover:border-zinc-400 transition-colors">
+          "Why hire Rannie for IT Support?" &rarr;
+        </button>
+        <button type="button" data-prompt="Tell me about the Lakbay project" class="quick-prompt-btn text-left px-3 py-2 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200 hover:border-zinc-900 dark:hover:border-zinc-400 transition-colors">
+          "Tell me about the Lakbay project" &rarr;
+        </button>
+        <button type="button" data-prompt="Summarize cybersecurity skills" class="quick-prompt-btn text-left px-3 py-2 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200 hover:border-zinc-900 dark:hover:border-zinc-400 transition-colors">
+          "Summarize cybersecurity skills" &rarr;
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section id="projects" class="space-y-6">
+    <div class="flex items-baseline justify-between border-b border-zinc-200 dark:border-zinc-800 pb-3">
+      <h2 class="text-xs font-mono uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
+        01 / Featured Projects
+      </h2>
+      <span class="text-xs font-mono text-zinc-400 dark:text-zinc-500">Selected Builds</span>
+    </div>
+
+    <div class="space-y-4">
+      <!-- Project 1: Lakbay -->
+      <article class="group p-5 rounded-xl border border-zinc-200/90 dark:border-zinc-800/90 hover:border-zinc-400 dark:hover:border-zinc-600 bg-white dark:bg-zinc-950/60 transition-all">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 class="text-base sm:text-lg font-semibold text-zinc-900 dark:text-zinc-100">
+            Lakbay
+          </h3>
+          <button type="button" data-prompt="Explain the technical details and user flow of Rannie's Lakbay project." class="quick-prompt-btn self-start sm:self-auto inline-flex items-center gap-1 text-xs font-mono text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+            <span>Ask AI about this</span>
+            <span>&#8599;</span>
+          </button>
+        </div>
+        <p class="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+          Mobile-first Philippine public transport mapping and multi-modal commuter fare calculator web app featuring road-aligned routing and location autocomplete.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-1.5">
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Web App</span>
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Road-Aligned Routing</span>
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Fare Calculation</span>
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Mobile-First UI</span>
+        </div>
+      </article>
+
+      <!-- Project 2: Full-Spectrum Security AI Platform -->
+      <article class="group p-5 rounded-xl border border-zinc-200/90 dark:border-zinc-800/90 hover:border-zinc-400 dark:hover:border-zinc-600 bg-white dark:bg-zinc-950/60 transition-all">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 class="text-base sm:text-lg font-semibold text-zinc-900 dark:text-zinc-100">
+            Full-Spectrum Security AI Platform
+          </h3>
+          <button type="button" data-prompt="How does Rannie's Full-Spectrum Security AI Platform work with MCP servers and Docker / OWASP Juice Shop?" class="quick-prompt-btn self-start sm:self-auto inline-flex items-center gap-1 text-xs font-mono text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+            <span>Ask AI about this</span>
+            <span>&#8599;</span>
+          </button>
+        </div>
+        <p class="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+          Local Ubuntu Linux security platform integrating offensive, defensive, and Wi-Fi auditing MCP tool servers with Dockerized lab targets like OWASP Juice Shop and authorized lab guardrails.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-1.5">
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Ubuntu Linux</span>
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">MCP Tool Servers</span>
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Docker &amp; Juice Shop</span>
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Wi-Fi Auditing</span>
+        </div>
+      </article>
+
+      <!-- Project 3: Interactive Supermarket Product Locator -->
+      <article class="group p-5 rounded-xl border border-zinc-200/90 dark:border-zinc-800/90 hover:border-zinc-400 dark:hover:border-zinc-600 bg-white dark:bg-zinc-950/60 transition-all">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 class="text-base sm:text-lg font-semibold text-zinc-900 dark:text-zinc-100">
+            Interactive Supermarket Product Locator
+          </h3>
+          <button type="button" data-prompt="Tell me about the bilingual search and pathfinding in the Interactive Supermarket Product Locator." class="quick-prompt-btn self-start sm:self-auto inline-flex items-center gap-1 text-xs font-mono text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+            <span>Ask AI about this</span>
+            <span>&#8599;</span>
+          </button>
+        </div>
+        <p class="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+          Store floor-plan pathfinding prototype with bilingual English/Tagalog search (e.g., mapping &lsquo;asukal&rsquo; to sugar and &lsquo;toyo&rsquo; to soy sauce).
+        </p>
+        <div class="mt-4 flex flex-wrap gap-1.5">
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Pathfinding</span>
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Bilingual NLP/Search</span>
+          <span class="px-2 py-0.5 text-[11px] font-mono rounded bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400">Floor-Plan UI</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Work Experience Section -->
+  <section id="experience" class="space-y-6">
+    <div class="flex items-baseline justify-between border-b border-zinc-200 dark:border-zinc-800 pb-3">
+      <h2 class="text-xs font-mono uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
+        02 / Work Experience
+      </h2>
+      <span class="text-xs font-mono text-zinc-400 dark:text-zinc-500">Operations &amp; AI</span>
+    </div>
+
+    <div class="space-y-6">
+      <!-- Role 1 -->
+      <div class="relative pl-5 border-l border-zinc-200 dark:border-zinc-800 space-y-1.5">
+        <div class="absolute -left-[4.5px] top-1.5 w-2 h-2 rounded-full bg-zinc-900 dark:bg-zinc-100"></div>
+        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+          <h3 class="text-base font-semibold text-zinc-900 dark:text-zinc-100">
+            AI Data Annotator &amp; Evaluator
+          </h3>
+          <span class="text-xs font-mono text-emerald-600 dark:text-emerald-400">
+              Current
+            </span>
+        </div>
+        <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          Evaluating and rating AI model outputs, writing high-precision prompts and responses, and applying structured analytical rubrics to verify factual accuracy and technical reasoning.
+        </p>
+      </div>
+
+      <!-- Role 2 -->
+      <div class="relative pl-5 border-l border-zinc-200 dark:border-zinc-800 space-y-1.5">
+        <div class="absolute -left-[4.5px] top-1.5 w-2 h-2 rounded-full bg-zinc-400 dark:bg-zinc-600"></div>
+        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+          <h3 class="text-base font-semibold text-zinc-900 dark:text-zinc-100">
+            Merchandiser &amp; Service Crew Member
+          </h3>
+          <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400">
+              Jollibee
+            </span>
+        </div>
+        <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          Customer-facing operations, fast-paced teamwork, and inventory handling—delivering calm, reliable service under peak operational pressure.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Credentials Section -->
+  <section id="education" class="space-y-6">
+    <div class="flex items-baseline justify-between border-b border-zinc-200 dark:border-zinc-800 pb-3">
+      <h2 class="text-xs font-mono uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
+        03 / Education &amp; Credentials
+      </h2>
+      <span class="text-xs font-mono text-zinc-400 dark:text-zinc-500">Academic &amp; Certs</span>
+    </div>
+
+    <div class="grid grid-cols-1 gap-4">
+      <div class="p-4 rounded-xl border border-zinc-200/90 dark:border-zinc-800/90 bg-zinc-50/40 dark:bg-zinc-900/30">
+        <h3 class="text-sm sm:text-base font-semibold text-zinc-900 dark:text-zinc-100">
+          Computer Programming Coursework
+        </h3>
+        <p class="mt-1 text-xs sm:text-sm text-zinc-600 dark:text-zinc-400">
+          Core focus in Operating Systems, Computer Networking, Java, Python, React, TypeScript, and Visual Basic 6.0.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="p-4 rounded-xl border border-zinc-200/90 dark:border-zinc-800/90 bg-zinc-50/40 dark:bg-zinc-900/30">
+          <h3 class="text-sm sm:text-base font-semibold text-zinc-900 dark:text-zinc-100">
+            Certificate in Cybersecurity
+          </h3>
+          <p class="mt-1 text-xs sm:text-sm text-zinc-600 dark:text-zinc-400">
+            Practical network defense, Linux security hardening, and wireless auditing methodologies.
+          </p>
+        </div>
+
+        <div class="p-4 rounded-xl border border-zinc-200/90 dark:border-zinc-800/90 bg-zinc-50/40 dark:bg-zinc-900/30">
+          <h3 class="text-sm sm:text-base font-semibold text-zinc-900 dark:text-zinc-100">
+            Two-Year Vocational Degree
+          </h3>
+          <p class="mt-1 text-xs sm:text-sm text-zinc-600 dark:text-zinc-400">
+            Applied technical training and hands-on systems implementation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Matrix -->
+  <section id="skills" class="space-y-6">
+    <div class="flex items-baseline justify-between border-b border-zinc-200 dark:border-zinc-800 pb-3">
+      <h2 class="text-xs font-mono uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
+        04 / Technical Stack &amp; Tools
+      </h2>
+      <span class="text-xs font-mono text-zinc-400 dark:text-zinc-500">14 Core Competencies</span>
+    </div>
+
+    <div class="space-y-4">
+      <!-- Systems & Networking -->
+      <div class="space-y-2">
+        <h3 class="text-xs font-mono text-zinc-500 dark:text-zinc-400">Systems, Infrastructure &amp; Security</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Ubuntu Linux</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Bash/CLI</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">TCP/IP Networking</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Nmap</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Aircrack-ng</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Wifite2</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Docker</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Wine</span>
+        </div>
+      </div>
+
+      <!-- Development & Tooling -->
+      <div class="space-y-2">
+        <h3 class="text-xs font-mono text-zinc-500 dark:text-zinc-400">Programming, Web &amp; Media</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Python</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Java</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">TypeScript</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">React</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">HTML/CSS</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Visual Basic 6.0</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">OBS / NDI</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">Kdenlive</span>
+          <span class="px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-800 dark:text-zinc-200">ElevenLabs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist Footer -->
+  <footer class="pt-8 border-t border-zinc-200 dark:border-zinc-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-zinc-500 dark:text-zinc-400 font-mono">
+    <div>
+      &copy; <span id="year"></span> Rannie Yusores &mdash; Cavite City, Philippines
+    </div>
+    <div class="flex items-center gap-4">
+      <button type="button" id="footer-ai-trigger" class="underline underline-offset-4 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+        Chat with Resume AI
+      </button>
+      <a href="#top" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+        Back to top &uarr;
+      </a>
+    </div>
+  </footer>
+
+</main>
+
+<!-- Floating AI Assistant Trigger Button -->
+<button id="floating-ai-btn" type="button" aria-label="Open AI Resume Assistant" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 shadow-lg hover:scale-[1.02] active:scale-[0.99] transition-all border border-zinc-700/40 dark:border-zinc-300/40">
+  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
+  </svg>
+  <span class="text-xs font-medium tracking-tight">Ask Rannie's AI</span>
+</button>
+
+<!-- AI Assistant Slide-Over Drawer / Modal -->
+<div id="ai-drawer-backdrop" class="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs hidden opacity-0 transition-opacity duration-200" aria-hidden="true"></div>
+
+<aside id="ai-drawer" aria-label="AI Resume Assistant" class="fixed inset-y-0 right-0 z-50 w-full sm:w-[440px] max-w-full bg-white dark:bg-zinc-950 border-l border-zinc-200 dark:border-zinc-800 shadow-2xl transform translate-x-full transition-transform duration-250 ease-out flex flex-col">
+
+  <!-- Drawer Header -->
+  <div class="px-5 py-4 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between">
+    <div class="flex items-center gap-2.5">
+      <div class="w-8 h-8 rounded-lg bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 flex items-center justify-center font-mono text-xs font-bold">
+        RY
+      </div>
+      <div>
+        <h2 class="text-sm font-semibold text-zinc-900 dark:text-zinc-100 leading-none">
+          Rannie's Resume Assistant
+        </h2>
+        <p class="mt-1 text-[11px] font-mono text-zinc-500 dark:text-zinc-400">
+          Ask about roles, Linux labs &amp; projects
+        </p>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-1">
+      <button id="toggle-api-config-btn" type="button" title="Configure Gemini API Key" class="p-2 rounded-lg text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 5.25a3 3 0 013 3m3 0a6 6 0 01-7.029 5.912c-.563-.097-1.159.026-1.563.43L10.5 17.25H8.25v2.25H6v2.25H2.25v-2.818c0-.597.237-1.17.659-1.591l6.499-6.499c.404-.404.527-1 .43-1.563A6 6 0 1121.75 8.25z" />
+        </svg>
+      </button>
+      <button id="clear-chat-btn" type="button" title="Reset conversation" class="p-2 rounded-lg text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+        </svg>
+      </button>
+      <button id="close-ai-btn" type="button" aria-label="Close AI Assistant" class="p-2 rounded-lg text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Collapsible Gemini API Key Config Bar -->
+  <div id="api-config-panel" class="hidden px-5 py-3 border-b border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 space-y-2">
+    <div class="flex items-center justify-between">
+      <label for="gemini-api-key-input" class="text-[11px] font-mono uppercase tracking-wider text-zinc-600 dark:text-zinc-300">
+        Gemini API Key (Optional Override)
+      </label>
+      <span id="api-key-status" class="text-[11px] font-mono text-emerald-600 dark:text-emerald-400">Live Gemini Active</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <input
+              id="gemini-api-key-input"
+              type="password"
+              placeholder="AIzaSy... (leave empty to use built-in live AI)"
+              class="flex-1 px-3 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 focus:outline-none focus:border-zinc-900 dark:focus:border-zinc-400"
+      />
+      <button id="save-api-key-btn" type="button" class="px-3 py-1.5 text-xs font-medium rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 hover:opacity-90 transition-opacity">
+        Save
+      </button>
+      <button id="clear-api-key-btn" type="button" class="px-2.5 py-1.5 text-xs font-mono rounded-lg border border-zinc-200 dark:border-zinc-700 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors">
+        Clear
+      </button>
+    </div>
+  </div>
+
+  <!-- Chat Messages Area -->
+  <div id="chat-messages" class="flex-1 overflow-y-auto p-5 space-y-4 text-sm">
+    <!-- Initial Welcome Message -->
+    <div class="flex flex-col gap-1.5 max-w-[90%]">
+      <span class="text-[11px] font-mono text-zinc-400 dark:text-zinc-500">Assistant</span>
+      <div class="p-3.5 rounded-2xl rounded-tl-sm bg-zinc-100 dark:bg-zinc-900 text-zinc-800 dark:text-zinc-200 leading-relaxed border border-zinc-200/60 dark:border-zinc-800">
+        Hi! I'm Rannie Yusores's AI portfolio assistant. Ask me anything about Rannie's fit for <strong>IT Technical Support</strong>, <strong>Help Desk Operations</strong>, <strong>Junior SOC/NOC Analyst</strong>, or <strong>Junior Cloud/Systems Support</strong> roles—or ask about projects like <em>Lakbay</em> and his <em>Ubuntu Linux Security AI Platform</em>.
+      </div>
+    </div>
+  </div>
+
+  <!-- Drawer Suggested Chips -->
+  <div class="px-5 py-2.5 border-t border-zinc-100 dark:border-zinc-900 bg-zinc-50/50 dark:bg-zinc-900/30 flex gap-1.5 overflow-x-auto">
+    <button type="button" data-prompt="Why hire Rannie for IT Support?" class="drawer-chip shrink-0 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors">
+      Why hire for IT Support?
+    </button>
+    <button type="button" data-prompt="Tell me about the Lakbay project" class="drawer-chip shrink-0 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors">
+      Lakbay project
+    </button>
+    <button type="button" data-prompt="Summarize cybersecurity skills" class="drawer-chip shrink-0 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors">
+      Cybersecurity skills
+    </button>
+    <button type="button" data-prompt="What is Rannie's location and work experience?" class="drawer-chip shrink-0 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 text-zinc-700 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors">
+      Experience &amp; Location
+    </button>
+  </div>
+
+  <!-- Chat Input Form -->
+  <form id="chat-form" class="p-4 border-t border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 flex items-center gap-2">
+    <input
+            id="chat-input"
+            type="text"
+            autocomplete="off"
+            placeholder="Ask a question about Rannie..."
+            class="flex-1 px-3.5 py-2.5 text-sm rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-500 focus:outline-none focus:border-zinc-900 dark:focus:border-zinc-400 transition-colors"
+    />
+    <button
+            id="chat-submit"
+            type="submit"
+            aria-label="Send message"
+            class="p-2.5 rounded-xl bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 hover:opacity-90 disabled:opacity-40 transition-opacity"
+    >
+      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+      </svg>
+    </button>
+  </form>
+</aside>
+
+<!-- Toast Notification Banner (Replaces alert()) -->
+<div id="toast-banner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 text-xs font-mono shadow-lg opacity-0 pointer-events-none transition-opacity duration-200">
+  Copied profile summary to clipboard
+</div>
+
+<script>
+  // Set current year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // ==========================================
+  // 1. Theme Management (Light / Dark Mode)
+  // ==========================================
+  const htmlEl = document.documentElement;
+  const themeToggleBtn = document.getElementById('theme-toggle');
+
+  function initTheme() {
+    const savedTheme = localStorage.getItem('rannie-cv-theme');
+    if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      htmlEl.classList.add('dark');
+    } else {
+      htmlEl.classList.remove('dark');
+    }
+  }
+
+  themeToggleBtn.addEventListener('click', () => {
+    htmlEl.classList.toggle('dark');
+    const isDark = htmlEl.classList.contains('dark');
+    localStorage.setItem('rannie-cv-theme', isDark ? 'dark' : 'light');
+  });
+
+  initTheme();
+
+  // ==========================================
+  // 2. Toast & Clipboard Copy Utility
+  // ==========================================
+  const toastBanner = document.getElementById('toast-banner');
+  const copySummaryBtn = document.getElementById('copy-summary-btn');
+  const copyBtnLabel = document.getElementById('copy-btn-label');
+
+  function showToast(message) {
+    toastBanner.textContent = message;
+    toastBanner.classList.remove('opacity-0');
+    toastBanner.classList.add('opacity-100');
+    setTimeout(() => {
+      toastBanner.classList.remove('opacity-100');
+      toastBanner.classList.add('opacity-0');
+    }, 2400);
+  }
+
+  copySummaryBtn.addEventListener('click', () => {
+    const summaryText = `Rannie Yusores — Cavite City, Philippines
+Target Roles: IT Technical Support, Help Desk Operations, Junior SOC/NOC Analyst, Junior Cloud/Systems Support
+Summary: Computer Programming student and Cybersecurity Certificate holder with hands-on Linux administration, wireless network auditing, AI data annotation, and full-stack web prototyping experience.
+Key Skills: Ubuntu Linux, Bash/CLI, TCP/IP Networking, Nmap, Aircrack-ng, Wifite2, Docker, Python, Java, TypeScript, React, HTML/CSS, Visual Basic 6.0, OBS Studio.`;
+
+    const tempInput = document.createElement('textarea');
+    tempInput.value = summaryText;
+    document.body.appendChild(tempInput);
+    tempInput.select();
+    try {
+      document.execCommand('copy');
+      copyBtnLabel.textContent = 'Copied!';
+      showToast('Resume summary copied to clipboard');
+      setTimeout(() => {
+        copyBtnLabel.textContent = 'Copy Profile';
+      }, 2000);
+    } catch (err) {
+      showToast('Unable to copy automatically');
+    }
+    document.body.removeChild(tempInput);
+  });
+
+  // ==========================================
+  // 3. AI Assistant Drawer Controls
+  // ==========================================
+  const aiDrawer = document.getElementById('ai-drawer');
+  const aiBackdrop = document.getElementById('ai-drawer-backdrop');
+  const floatingAiBtn = document.getElementById('floating-ai-btn');
+  const headerAiBtn = document.getElementById('header-ai-btn');
+  const footerAiTrigger = document.getElementById('footer-ai-trigger');
+  const closeAiBtn = document.getElementById('close-ai-btn');
+  const clearChatBtn = document.getElementById('clear-chat-btn');
+  const chatMessages = document.getElementById('chat-messages');
+  const chatForm = document.getElementById('chat-form');
+  const chatInput = document.getElementById('chat-input');
+  const chatSubmit = document.getElementById('chat-submit');
+
+  function openDrawer() {
+    aiBackdrop.classList.remove('hidden');
+    // Trigger reflow for smooth transition
+    void aiBackdrop.offsetWidth;
+    aiBackdrop.classList.remove('opacity-0');
+    aiBackdrop.classList.add('opacity-100');
+    aiDrawer.classList.remove('translate-x-full');
+    setTimeout(() => chatInput.focus(), 200);
+  }
+
+  function closeDrawer() {
+    aiBackdrop.classList.remove('opacity-100');
+    aiBackdrop.classList.add('opacity-0');
+    aiDrawer.classList.add('translate-x-full');
+    setTimeout(() => {
+      aiBackdrop.classList.add('hidden');
+    }, 220);
+  }
+
+  floatingAiBtn.addEventListener('click', openDrawer);
+  headerAiBtn.addEventListener('click', openDrawer);
+  footerAiTrigger.addEventListener('click', openDrawer);
+  closeAiBtn.addEventListener('click', closeDrawer);
+  aiBackdrop.addEventListener('click', closeDrawer);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !aiDrawer.classList.contains('translate-x-full')) {
+      closeDrawer();
+    }
+  });
+
+  // ==========================================
+  // 4. Gemini API Integration & Fallback Logic
+  // ==========================================
+  const toggleApiConfigBtn = document.getElementById('toggle-api-config-btn');
+  const apiConfigPanel = document.getElementById('api-config-panel');
+  const geminiApiKeyInput = document.getElementById('gemini-api-key-input');
+  const saveApiKeyBtn = document.getElementById('save-api-key-btn');
+  const clearApiKeyBtn = document.getElementById('clear-api-key-btn');
+  const apiKeyStatus = document.getElementById('api-key-status');
+
+  function getConfiguredApiKey() {
+    const storedKey = localStorage.getItem('rannie-gemini-api-key');
+    return (storedKey && storedKey.trim()) || "";
+  }
+
+  function syncApiKeyUi() {
+    const key = getConfiguredApiKey();
+    geminiApiKeyInput.value = key;
+    apiKeyStatus.textContent = key ? 'Custom Key Active' : 'Live Gemini Active';
+  }
+
+  toggleApiConfigBtn.addEventListener('click', () => {
+    apiConfigPanel.classList.toggle('hidden');
+    if (!apiConfigPanel.classList.contains('hidden')) {
+      geminiApiKeyInput.focus();
+    }
+  });
+
+  saveApiKeyBtn.addEventListener('click', () => {
+    const val = geminiApiKeyInput.value.trim();
+    if (val) {
+      localStorage.setItem('rannie-gemini-api-key', val);
+      showToast('Saved Gemini API key locally');
+    } else {
+      localStorage.removeItem('rannie-gemini-api-key');
+      showToast('Cleared custom API key');
+    }
+    syncApiKeyUi();
+  });
+
+  clearApiKeyBtn.addEventListener('click', () => {
+    localStorage.removeItem('rannie-gemini-api-key');
+    syncApiKeyUi();
+    showToast('Using runtime environment / offline fallback');
+  });
+
+  syncApiKeyUi();
+
+  const SYSTEM_INSTRUCTION = `You are the official AI Resume Assistant for Rannie Yusores, representing Rannie professionally, concisely, and accurately to recruiters, hiring managers, and technical interviewers.
+
+Here is Rannie Yusores's complete verified profile:
+- Name: Rannie Yusores
+- Location: Cavite City, Philippines
+- Target Roles: IT Technical Support, Help Desk Operations, Junior SOC/NOC Analyst, Junior Cloud/Systems Support
+- Summary: Computer Programming student and Cybersecurity Certificate holder with hands-on Linux administration, wireless network auditing, AI data annotation, and full-stack web prototyping experience.
+- Education & Credentials:
+  1. Computer Programming Coursework (Operating Systems, Computer Networking, Visual Basic 6.0, Java, Python, React, TypeScript)
+  2. Certificate in Cybersecurity
+  3. Two-Year Vocational Degree
+- Featured Projects:
+  1. Lakbay: Mobile-first Philippine public transport mapping and multi-modal commuter fare calculator web app featuring road-aligned routing and location autocomplete.
+  2. Full-Spectrum Security AI Platform: Local Ubuntu Linux security platform integrating offensive, defensive, and Wi-Fi auditing MCP tool servers with Dockerized targets like OWASP Juice Shop and authorized lab guardrails.
+  3. Interactive Supermarket Product Locator: Store floor-plan pathfinding prototype with bilingual English/Tagalog search (e.g., mapping 'asukal' to sugar and 'toyo' to soy sauce).
+- Work Experience:
+  1. AI Data Annotator & Evaluator (Current): Evaluating and rating AI model outputs, writing high-precision prompts and responses, and applying structured analytical rubrics to verify factual accuracy and technical reasoning.
+  2. Merchandiser & Service Crew Member (Jollibee): Customer-facing operations, fast-paced teamwork, and inventory handling under peak operational pressure.
+- Technical Stack & Tools: Ubuntu Linux, Bash/CLI, TCP/IP Networking, Nmap, Aircrack-ng, Wifite2, Docker, Wine, Python, Java, TypeScript, React, HTML/CSS, Visual Basic 6.0, OBS / NDI, Kdenlive, ElevenLabs.
+
+Guidelines:
+- Keep answers clear, well-structured, and helpful for recruiters or technical interviewers.
+- Never invent credentials or facts not listed above.
+- If asked something outside Rannie's resume/profile, politely note what is documented and offer to answer questions about Rannie's roles, projects, experience, or skills.`;
+
+  // Conversation history for multi-turn Gemini context
+  let conversationHistory = [];
+
+  function escapeHtml(str) {
+    return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+  }
+
+  function formatMessageText(text) {
+    // Safely escape HTML first, then convert line breaks and **bold** spans
+    const safe = escapeHtml(text).replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+    return safe
+            .split(/\n{2,}/)
+            .map((para) => `<p class="mb-2 last:mb-0">${para.replace(/\n/g, '<br>')}</p>`)
+            .join('');
+  }
+
+  function appendMessage(role, content, isTyping = false) {
+    const wrapper = document.createElement('div');
+    const id = 'msg-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7);
+    wrapper.id = id;
+
+    if (role === 'user') {
+      wrapper.className = 'flex flex-col items-end gap-1 ml-auto max-w-[85%]';
+      wrapper.innerHTML = `
+          <span class="text-[11px] font-mono text-zinc-400 dark:text-zinc-500">You</span>
+          <div class="px-3.5 py-2.5 rounded-2xl rounded-tr-sm bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 leading-relaxed shadow-xs">
+            ${escapeHtml(content)}
+          </div>
+        `;
+    } else {
+      wrapper.className = 'flex flex-col items-start gap-1 max-w-[92%]';
+      const bodyHtml = isTyping
+              ? `<div class="dot-pulse text-zinc-500 dark:text-zinc-400 py-1 px-1"><span></span><span></span><span></span></div>`
+              : formatMessageText(content);
+      wrapper.innerHTML = `
+          <span class="text-[11px] font-mono text-zinc-400 dark:text-zinc-500">Assistant</span>
+          <div class="px-3.5 py-2.5 rounded-2xl rounded-tl-sm bg-zinc-100 dark:bg-zinc-900 text-zinc-800 dark:text-zinc-200 leading-relaxed border border-zinc-200/60 dark:border-zinc-800">
+            ${bodyHtml}
+          </div>
+        `;
+    }
+
+    chatMessages.appendChild(wrapper);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+    return id;
+  }
+
+  function removeMessage(id) {
+    const el = document.getElementById(id);
+    if (el) el.remove();
+  }
+
+  function buildOfflineFallback(promptText) {
+    const q = promptText.toLowerCase();
+
+    if (q.includes('lakbay')) {
+      return '**Lakbay** is Rannie Yusores\'s mobile-first Philippine public transport mapping and multi-modal commuter fare calculator web app. It focuses on road-aligned routing and location autocomplete to help commuters plan routes and estimate fares cleanly on mobile and desktop.';
+    }
+    if (q.includes('security') || q.includes('cyber') || q.includes('nmap') || q.includes('linux') || q.includes('juice')) {
+      return 'Rannie holds a **Certificate in Cybersecurity** and built the **Full-Spectrum Security AI Platform** on **Ubuntu Linux**, integrating offensive, defensive, and Wi-Fi auditing MCP tool servers with Dockerized lab targets like **OWASP Juice Shop** and authorized lab guardrails. Key tools include **Ubuntu Linux**, **Bash/CLI**, **TCP/IP Networking**, **Nmap**, **Aircrack-ng**, **Wifite2**, **Docker**, and **Wine**.';
+    }
+    if (q.includes('supermarket') || q.includes('locator') || q.includes('asukal') || q.includes('toyo')) {
+      return 'The **Interactive Supermarket Product Locator** is a store floor-plan pathfinding prototype with bilingual English/Tagalog search—such as mapping Tagalog queries like **\'asukal\'** to sugar and **\'toyo\'** to soy sauce.';
+    }
+    if (q.includes('experience') || q.includes('location') || q.includes('jollibee') || q.includes('annotator')) {
+      return 'Based in **Cavite City, Philippines**, Rannie currently works as an **AI Data Annotator & Evaluator** (rating model outputs, crafting prompts/responses, and applying structured analytical rubrics) and previously worked at **Jollibee** as a **Merchandiser & Service Crew Member**, gaining hands-on customer service, inventory, and high-pace operational reliability.';
+    }
+    if (q.includes('it support') || q.includes('hire') || q.includes('role') || q.includes('help desk') || q.includes('soc') || q.includes('noc')) {
+      return 'Rannie targets **IT Technical Support**, **Help Desk Operations**, **Junior SOC/NOC Analyst**, and **Junior Cloud/Systems Support** roles. Combining **Computer Programming** coursework, a **Certificate in Cybersecurity**, **Ubuntu Linux / TCP/IP / Docker** familiarity, structured AI evaluation discipline, and customer-facing operations experience from **Jollibee**, Rannie brings practical troubleshooting and clear communication.';
+    }
+
+    return 'Rannie Yusores (Cavite City, Philippines) targets **IT Technical Support**, **Help Desk Operations**, **Junior SOC/NOC Analyst**, and **Junior Cloud/Systems Support** roles. Highlights include **Lakbay**, the **Full-Spectrum Security AI Platform** (Ubuntu Linux, MCP servers, Docker, OWASP Juice Shop), the **Interactive Supermarket Product Locator**, **AI Data Annotator & Evaluator** experience, and **Jollibee** operations experience. Add a Gemini API key via the key icon above for live AI responses.';
+  }
+
+  async function callGeminiWithBackoff(userMessage, customApiKey, maxRetries = 2) {
+    const apiKey = customApiKey || "";
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+    const contents = [
+      ...conversationHistory,
+      {
+        role: 'user',
+        parts: [{ text: userMessage }],
+      },
+    ];
+
+    let attempt = 0;
+    while (true) {
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            systemInstruction: {
+              parts: [{ text: SYSTEM_INSTRUCTION }],
+            },
+            contents,
+            generationConfig: {
+              temperature: 0.4,
+              maxOutputTokens: 600,
+            },
+          }),
+        });
+
+        if (!response.ok) {
+          if ((response.status === 429 || response.status >= 500) && attempt < maxRetries) {
+            const delayMs = 1000 * Math.pow(2, attempt);
+            attempt += 1;
+            await new Promise((resolve) => setTimeout(resolve, delayMs));
+            continue;
+          }
+          throw new Error(`Gemini API request failed with status ${response.status}`);
+        }
+
+        const data = await response.json();
+        const replyText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!replyText) {
+          throw new Error('Empty response received from Gemini API');
+        }
+
+        conversationHistory.push(
+                { role: 'user', parts: [{ text: userMessage }] },
+                { role: 'model', parts: [{ text: replyText }] }
+        );
+        if (conversationHistory.length > 12) {
+          conversationHistory = conversationHistory.slice(-12);
+        }
+
+        return replyText;
+      } catch (err) {
+        if (attempt < maxRetries) {
+          const delayMs = 1000 * Math.pow(2, attempt);
+          attempt += 1;
+          await new Promise((resolve) => setTimeout(resolve, delayMs));
+          continue;
+        }
+        throw err;
+      }
+    }
+  }
+
+  async function handleUserPrompt(rawText) {
+    const trimmed = (rawText || '').trim();
+    if (!trimmed) return;
+
+    openDrawer();
+    appendMessage('user', trimmed);
+    chatInput.value = '';
+    chatSubmit.disabled = true;
+
+    const typingId = appendMessage('assistant', '', true);
+
+    try {
+      const customApiKey = getConfiguredApiKey();
+      const answer = await callGeminiWithBackoff(trimmed, customApiKey);
+      removeMessage(typingId);
+      appendMessage('assistant', answer, false);
+    } catch (err) {
+      removeMessage(typingId);
+      const fallbackAnswer = buildOfflineFallback(trimmed);
+      appendMessage('assistant', `${fallbackAnswer}\n\n*(Note: Live Gemini request could not connect—add your Gemini API key via the key icon at the top of this chat if you are hosting this outside Canvas.)*`, false);
+    } finally {
+      chatSubmit.disabled = false;
+      chatInput.focus();
+    }
+  }
+
+  chatForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    handleUserPrompt(chatInput.value);
+  });
+
+  document.querySelectorAll('.quick-prompt-btn, .drawer-chip').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const prompt = btn.getAttribute('data-prompt');
+      handleUserPrompt(prompt);
+    });
+  });
+
+  clearChatBtn.addEventListener('click', () => {
+    conversationHistory = [];
+    chatMessages.innerHTML = `
+        <div class="flex flex-col gap-1.5 max-w-[90%]">
+          <span class="text-[11px] font-mono text-zinc-400 dark:text-zinc-500">Assistant</span>
+          <div class="p-3.5 rounded-2xl rounded-tl-sm bg-zinc-100 dark:bg-zinc-900 text-zinc-800 dark:text-zinc-200 leading-relaxed border border-zinc-200/60 dark:border-zinc-800">
+            Conversation reset. Ask me about <Rann></Rann>ie's target roles, projects like <em>Lakbay</em> or the <em>Ubuntu Linux Security AI Platform</em>, or technical stack.
+          </div>
+        </div>
+      `;
+    showToast('Chat conversation reset');
+  });
+</script>
+</body>
+</html>
