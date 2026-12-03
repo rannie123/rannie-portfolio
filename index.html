@@ -710,7 +710,7 @@
 <!-- AI Assistant Compact Floating Chat Card -->
 <div id="ai-drawer-backdrop" class="fixed inset-0 z-50 bg-black/40 backdrop-blur-xs hidden opacity-0 transition-opacity duration-200" aria-hidden="true"></div>
 
-<aside id="ai-drawer" aria-label="AI Assistant" class="fixed bottom-0 right-0 z-50 w-full sm:w-[390px] h-[520px] max-h-[82vh] sm:rounded-tl-2xl border-t sm:border-l border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 shadow-2xl flex flex-col transform translate-x-full transition-transform duration-300">
+<aside id="ai-drawer" aria-label="AI Assistant" class="fixed bottom-12 right-0 sm:right-4 z-50 w-full sm:w-[390px] h-[500px] max-h-[78vh] sm:rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 shadow-2xl flex flex-col transform translate-x-full transition-transform duration-300">
   <!-- Compact Floating Header -->
   <div class="px-4 py-3 border-b border-zinc-200 dark:border-zinc-800 bg-zinc-50/80 dark:bg-zinc-900/80 flex items-center justify-between">
     <div class="flex items-center gap-2.5">
@@ -1090,7 +1090,7 @@ Verified Profile:
             contents,
             generationConfig: {
               temperature: 0.3,
-              maxOutputTokens: 180,
+              maxOutputTokens: 650,
             },
           }),
         });
